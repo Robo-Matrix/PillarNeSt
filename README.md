@@ -107,7 +107,3 @@ Recently, our team also conduct some explorations into the application of multi-
   year={2023}
 }
 ```
-
-申请方式：请将你的简历以及相关项目/研究的介绍发送至 waynemao@limxdynamics.com ，简历格式：实习_姓名_学校_方向.pdf  
-PS. 同时也招收物理仿真实习生，视频生成/世界模型实习生，运动控制实习生， 还有少量全职HC。  
-PPS. 请简历优先投递邮箱，走内推通道  
